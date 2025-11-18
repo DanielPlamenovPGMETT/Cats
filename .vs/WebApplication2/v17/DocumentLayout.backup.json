@@ -1,0 +1,235 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|c:\\users\\xii class\\source\\repos\\webapplication2\\webapplication2\\views\\cat\\all.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\cat\\all.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|c:\\users\\xii class\\source\\repos\\webapplication2\\webapplication2\\views\\cat\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\cat\\add.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|c:\\users\\xii class\\source\\repos\\webapplication2\\webapplication2\\controllers\\catcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\catcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|c:\\users\\xii class\\source\\repos\\webapplication2\\webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|c:\\users\\xii class\\source\\repos\\webapplication2\\webapplication2\\views\\cat\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\cat\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|c:\\users\\xii class\\source\\repos\\webapplication2\\webapplication2\\models\\catviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\models\\catviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|c:\\users\\xii class\\source\\repos\\webapplication2\\webapplication2\\views\\cat\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\views\\cat\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|c:\\users\\xii class\\source\\repos\\webapplication2\\webapplication2\\data\\models\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\data\\models\\cat.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|c:\\users\\xii class\\source\\repos\\webapplication2\\webapplication2\\data\\aplicationsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\data\\aplicationsdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|c:\\users\\xii class\\source\\repos\\webapplication2\\webapplication2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|c:\\users\\xii class\\source\\repos\\webapplication2\\webapplication2\\webapplication2.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|",
+      "RelativeMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\webapplication2.csproj||{04B8AB82-A572-4FEF-95CE-5222444B6B64}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|c:\\users\\xii class\\source\\repos\\webapplication2\\webapplication2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|c:\\users\\xii class\\source\\repos\\webapplication2\\webapplication2\\migrations\\20251104103515_initaialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A0591360-5E1A-48EB-AA3C-F42A646E6AFC}|WebApplication2\\WebApplication2.csproj|solutionrelative:webapplication2\\migrations\\20251104103515_initaialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Program.cs",
+              "ToolTip": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Program.cs",
+              "RelativeToolTip": "WebApplication2\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T10:06:18.415Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AplicationsDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Data\\AplicationsDbContext.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Data\\AplicationsDbContext.cs",
+              "ToolTip": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Data\\AplicationsDbContext.cs",
+              "RelativeToolTip": "WebApplication2\\Data\\AplicationsDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T10:21:47.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Cat.cs",
+              "DocumentMoniker": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Data\\Models\\Cat.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Data\\Models\\Cat.cs",
+              "ToolTip": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Data\\Models\\Cat.cs",
+              "RelativeToolTip": "WebApplication2\\Data\\Models\\Cat.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T09:41:14.256Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CatViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Models\\CatViewModel.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Models\\CatViewModel.cs",
+              "ToolTip": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Models\\CatViewModel.cs",
+              "RelativeToolTip": "WebApplication2\\Models\\CatViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T08:40:20.309Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Add.cshtml",
+              "DocumentMoniker": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Cat\\Add.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Cat\\Add.cshtml",
+              "ToolTip": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Cat\\Add.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Cat\\Add.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-29T08:51:02.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "WebApplication2",
+              "DocumentMoniker": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\WebApplication2.csproj",
+              "RelativeDocumentMoniker": "WebApplication2\\WebApplication2.csproj",
+              "ToolTip": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\WebApplication2.csproj",
+              "RelativeToolTip": "WebApplication2\\WebApplication2.csproj",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-04T10:12:56.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "All.cshtml",
+              "DocumentMoniker": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Cat\\All.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Cat\\All.cshtml",
+              "ToolTip": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Cat\\All.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Cat\\All.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-07T06:06:51.494Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CatController.cs",
+              "DocumentMoniker": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\CatController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\CatController.cs",
+              "ToolTip": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\CatController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\CatController.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAgwGQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T08:46:18.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Cat\\Details.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Cat\\Details.cshtml",
+              "ToolTip": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Cat\\Details.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Cat\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-11T10:18:41.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Cat\\Edit.cshtml",
+              "RelativeDocumentMoniker": "WebApplication2\\Views\\Cat\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Views\\Cat\\Edit.cshtml",
+              "RelativeToolTip": "WebApplication2\\Views\\Cat\\Edit.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABUAAABkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-12T09:16:01.744Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\appsettings.json",
+              "RelativeDocumentMoniker": "WebApplication2\\appsettings.json",
+              "ToolTip": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\appsettings.json",
+              "RelativeToolTip": "WebApplication2\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-04T10:06:18.835Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "20251104103515_InitaialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20251104103515_InitaialCreate.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Migrations\\20251104103515_InitaialCreate.cs",
+              "ToolTip": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Migrations\\20251104103515_InitaialCreate.cs",
+              "RelativeToolTip": "WebApplication2\\Migrations\\20251104103515_InitaialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-04T10:35:16.21Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "WebApplication2\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\XII class\\source\\repos\\WebApplication2\\WebApplication2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "WebApplication2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-29T08:47:25.227Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
